@@ -1,0 +1,523 @@
+[
+  {
+    "tag": "greeting",
+    "domain": "general",
+    "patterns": ["hi", "hello", "hey", "good morning", "good afternoon", "is anyone there", "hey there", "greetings"],
+    "response": "Hello! I'm the campus assistant. Ask me about admissions, courses, fees, internships, or placements."
+  },
+  {
+    "tag": "goodbye",
+    "domain": "general",
+    "patterns": ["bye", "goodbye", "see you later", "talk to you later", "that's all thanks", "close chat"],
+    "response": "Goodbye! Feel free to come back anytime you have a question about the college."
+  },
+  {
+    "tag": "thanks",
+    "domain": "general",
+    "patterns": ["thanks", "thank you", "that helps", "appreciate it", "thanks a lot"],
+    "response": "You're welcome! Let me know if there's anything else you'd like to know."
+  },
+  {
+    "tag": "admission_eligibility",
+    "domain": "admissions",
+    "patterns": [
+      "what is the eligibility criteria for admission",
+      "am I eligible to apply",
+      "minimum marks required for admission",
+      "what percentage do I need to get in",
+      "eligibility for undergraduate admission",
+      "who can apply to this college"
+    ],
+    "response": "Admission eligibility generally requires a minimum of 60% marks (or equivalent CGPA) in your qualifying examination, with subject-specific requirements varying by program. Check the admissions page for the exact criteria for your chosen course."
+  },
+  {
+    "tag": "admission_process",
+    "domain": "admissions",
+    "patterns": [
+      "how do I apply for admission",
+      "what is the admission process",
+      "steps to apply to college",
+      "how to get admission",
+      "application procedure",
+      "how does the admission process work"
+    ],
+    "response": "The admission process involves filling out the online application form, uploading required documents, appearing for an entrance test or interview (if applicable), and completing fee payment upon selection. You'll receive updates via email at each stage."
+  },
+  {
+    "tag": "admission_deadline",
+    "domain": "admissions",
+    "patterns": [
+      "when is the application deadline",
+      "last date to apply",
+      "admission dates",
+      "when do applications close",
+      "application timeline"
+    ],
+    "response": "Application deadlines vary by program and intake session. Typically, applications open in the spring and close a few weeks before the semester begins — check the admissions calendar for exact dates."
+  },
+  {
+    "tag": "admission_documents",
+    "domain": "admissions",
+    "patterns": [
+      "what documents are required for admission",
+      "documents needed to apply",
+      "what should I upload with my application",
+      "required certificates for admission"
+    ],
+    "response": "You'll typically need your academic transcripts, identity proof, passport-sized photographs, entrance exam scorecard (if applicable), and a transfer/migration certificate for the admission process."
+  },
+  {
+    "tag": "admission_entrance_exam",
+    "domain": "admissions",
+    "patterns": [
+      "is there an entrance exam",
+      "do I need to take a test to get in",
+      "entrance exam details",
+      "which entrance exam is accepted"
+    ],
+    "response": "Most programs require an entrance exam score or an equivalent national-level test. Some programs also offer direct admission based on your qualifying exam marks — check your specific course's requirements."
+  },
+  {
+    "tag": "admission_contact",
+    "domain": "admissions",
+    "patterns": [
+      "how do I contact the admissions office",
+      "admissions office contact details",
+      "who do I email about admission",
+      "admissions helpdesk"
+    ],
+    "response": "You can reach the admissions office through the contact form on the college website, or visit the admissions helpdesk on campus during working hours for in-person assistance."
+  },
+  {
+    "tag": "courses_offered",
+    "domain": "courses",
+    "patterns": [
+      "what courses are offered",
+      "list of programs available",
+      "which degrees can I study",
+      "what can I study here",
+      "available courses"
+    ],
+    "response": "The college offers undergraduate and postgraduate programs across engineering, computer science, business administration, and the sciences. Visit the academics page for the full list of departments and specializations."
+  },
+  {
+    "tag": "course_duration",
+    "domain": "courses",
+    "patterns": [
+      "how long is the course",
+      "duration of the program",
+      "how many years is the degree",
+      "course length"
+    ],
+    "response": "Undergraduate programs typically run for 3 to 4 years, while postgraduate programs run for 1 to 2 years, depending on the specific course structure."
+  },
+  {
+    "tag": "course_syllabus",
+    "domain": "courses",
+    "patterns": [
+      "where can I find the syllabus",
+      "what subjects are covered",
+      "course curriculum details",
+      "syllabus for the program"
+    ],
+    "response": "Detailed syllabus for each course are published on the respective department's page, including semester-wise subjects, electives, and credit distribution."
+  },
+  {
+    "tag": "course_electives",
+    "domain": "courses",
+    "patterns": [
+      "are there elective subjects",
+      "can I choose optional courses",
+      "elective options available",
+      "minor subjects available"
+    ],
+    "response": "Yes, most programs offer elective subjects starting from the third semester, allowing you to specialize in areas that interest you alongside your core curriculum."
+  },
+  {
+    "tag": "course_change_branch",
+    "domain": "courses",
+    "patterns": [
+      "can I switch my branch",
+      "how to change my course after admission",
+      "branch change policy",
+      "transfer to a different department"
+    ],
+    "response": "Branch or course changes are usually permitted after the first year, subject to available seats and your academic performance. Contact the academic office for the branch-change application process."
+  },
+  {
+    "tag": "fees_total",
+    "domain": "fees",
+    "patterns": [
+      "what is the total fee",
+      "how much does the course cost",
+      "tuition fee details",
+      "fee structure",
+      "how much is fees",
+      "how much do I need to pay"
+    ],
+    "response": "Total fees vary by program and include tuition, examination, and development charges. The complete fee structure for each course is listed on the admissions page."
+  },
+  {
+    "tag": "fees_payment",
+    "domain": "fees",
+    "patterns": [
+      "how do I pay the fees",
+      "fee payment methods",
+      "can I pay fees online",
+      "modes of fee payment"
+    ],
+    "response": "Fees can be paid online via net banking, debit/credit card, or UPI through the student portal, or offline via demand draft at the accounts office."
+  },
+  {
+    "tag": "fees_installment",
+    "domain": "fees",
+    "patterns": [
+      "can I pay fees in installments",
+      "is there an installment option",
+      "split fee payment",
+      "semester-wise fee payment"
+    ],
+    "response": "Yes, fees can typically be paid in semester-wise installments. Speak with the accounts office if you'd like to set up a specific installment plan."
+  },
+  {
+    "tag": "fees_scholarship",
+    "domain": "fees",
+    "patterns": [
+      "are scholarships available",
+      "how do I apply for a scholarship",
+      "financial aid options",
+      "merit scholarship details",
+      "fee waiver"
+    ],
+    "response": "Merit-based and need-based scholarships are available for eligible students. Applications open each academic year — check the scholarships section on the website for criteria and deadlines."
+  },
+  {
+    "tag": "fees_refund",
+    "domain": "fees",
+    "patterns": [
+      "what is the fee refund policy",
+      "can I get my fee refunded",
+      "refund process if I withdraw",
+      "cancel admission and refund"
+    ],
+    "response": "Refunds are processed according to the institution's refund policy, which depends on how far in advance you withdraw before the semester starts. Partial refunds typically apply after classes begin."
+  },
+  {
+    "tag": "internship_how_to_apply",
+    "domain": "internships",
+    "patterns": [
+      "how do I apply for an internship",
+      "internship application process",
+      "where can I find internship openings",
+      "how to get an internship through college"
+    ],
+    "response": "Internship opportunities are posted on the placement cell's portal. You can apply directly through the portal, and shortlisted students are notified for interviews or assessments."
+  },
+  {
+    "tag": "internship_mandatory",
+    "domain": "internships",
+    "patterns": [
+      "is internship mandatory",
+      "do I have to do an internship",
+      "compulsory internship requirement",
+      "is internship part of the degree"
+    ],
+    "response": "Yes, most programs require a mandatory internship, typically completed during the summer break after your third year, and it carries academic credit."
+  },
+  {
+    "tag": "internship_duration",
+    "domain": "internships",
+    "patterns": [
+      "how long is the internship",
+      "internship duration",
+      "how many weeks is the internship program"
+    ],
+    "response": "Internships usually run for 6 to 8 weeks during the summer, though some departments offer semester-long internship options as well."
+  },
+  {
+    "tag": "internship_stipend",
+    "domain": "internships",
+    "patterns": [
+      "is the internship paid",
+      "do internships offer a stipend",
+      "internship salary",
+      "how much do interns get paid"
+    ],
+    "response": "Stipends vary by company and role — many partner companies offer paid internships, while some research-based internships may be unpaid but offer academic credit."
+  },
+  {
+    "tag": "internship_certificate",
+    "domain": "internships",
+    "patterns": [
+      "will I get a certificate for the internship",
+      "internship completion certificate",
+      "proof of internship"
+    ],
+    "response": "Yes, students receive an internship completion certificate from the host company, which should be submitted to the placement cell for academic credit."
+  },
+  {
+    "tag": "placement_process",
+    "domain": "placements",
+    "patterns": [
+      "how does placement work",
+      "placement process details",
+      "campus recruitment process",
+      "how do companies recruit on campus"
+    ],
+    "response": "The placement process includes pre-placement talks, an online or written test, technical interviews, and a final HR round. The placement cell coordinates scheduling with participating companies."
+  },
+  {
+    "tag": "placement_companies",
+    "domain": "placements",
+    "patterns": [
+      "which companies visit for placements",
+      "top recruiters",
+      "list of companies that hire from here",
+      "who recruits from this college"
+    ],
+    "response": "A range of companies across IT, core engineering, consulting, and finance sectors participate in campus placements each year. The full recruiter list is published on the placement cell's page."
+  },
+  {
+    "tag": "placement_package",
+    "domain": "placements",
+    "patterns": [
+      "what is the average package",
+      "highest salary package offered",
+      "placement statistics",
+      "how much do students earn after placement"
+    ],
+    "response": "Placement packages vary by role, company, and student performance. Average and highest package statistics from the most recent placement season are published in the annual placement report."
+  },
+  {
+    "tag": "placement_eligibility",
+    "domain": "placements",
+    "patterns": [
+      "am I eligible for placements",
+      "minimum CGPA for placement",
+      "placement eligibility criteria",
+      "backlog eligibility for placement"
+    ],
+    "response": "Placement eligibility usually requires a minimum CGPA (often around 6.0 or 60%) with no active academic backlogs at the time of the recruitment drive."
+  },
+  {
+    "tag": "placement_training",
+    "domain": "placements",
+    "patterns": [
+      "is there placement training",
+      "aptitude training for placements",
+      "mock interviews before placement",
+      "how do I prepare for placements"
+    ],
+    "response": "The placement cell conducts aptitude training, mock interviews, resume-building workshops, and soft-skills sessions in the months leading up to the placement season."
+  },
+  {
+  "tag": "academic_calendar",
+  "domain": "general",
+  "patterns": [
+    "when does college start",
+    "when does the semester start",
+    "academic calendar",
+    "when do classes begin",
+    "college reopening date",
+    "when does the new session start",
+    "what is college timing"
+  ],
+  "response": "The academic calendar with semester start and end dates is published on the college website before each session — check there or with the academic office for exact dates."
+},
+  {
+    "tag": "fallback",
+    "domain": "general",
+    "patterns": [],
+    "response": "I don't have specific information on that yet. Could you rephrase your question, or reach out to the relevant department office for details?"
+  },
+  {
+    "tag": "hostel_availability",
+    "domain": "hostel",
+    "patterns": [
+      "is hostel available",
+      "does the college have a hostel",
+      "hostel facility",
+      "on-campus accommodation",
+      "do you provide accommodation",
+      "hostel availability",
+      "residential facility for students"
+    ],
+    "response": "Yes, separate hostel facilities are available for boys and girls on campus, with limited seats allotted on a first-come, first-served basis each academic year."
+  },
+  {
+    "tag": "hostel_fee",
+    "domain": "hostel",
+    "patterns": [
+      "what is the hostel fee",
+      "hostel fee structure",
+      "how much does hostel cost",
+      "hostel charges per year",
+      "cost of staying in hostel"
+    ],
+    "response": "Hostel fees cover room rent, maintenance, and mess charges, billed separately from tuition. The exact amount depends on room type (single/shared) — check with the hostel office for the current structure."
+  },
+  {
+    "tag": "hostel_allotment",
+    "domain": "hostel",
+    "patterns": [
+      "how do I apply for a hostel room",
+      "hostel allotment process",
+      "how to get a hostel seat",
+      "hostel application form",
+      "how to book a hostel room"
+    ],
+    "response": "Hostel applications open after admission confirmation through the student portal. Rooms are allotted based on availability and, in some cases, distance from home or merit."
+  },
+  {
+    "tag": "hostel_rules",
+    "domain": "hostel",
+    "patterns": [
+      "what are the hostel rules",
+      "hostel curfew timing",
+      "hostel entry and exit timings",
+      "hostel rules and regulations",
+      "can I leave hostel at night"
+    ],
+    "response": "Hostels have a curfew (typically 9-10 PM for entry), mandatory attendance in the register, and rules around visitors and outings. The full hostel handbook is shared with residents at check-in."
+  },
+  {
+    "tag": "hostel_mess",
+    "domain": "hostel",
+    "patterns": [
+      "is mess food included in hostel fee",
+      "hostel mess menu",
+      "food facility in hostel",
+      "mess timings",
+      "can I opt out of mess"
+    ],
+    "response": "Mess facilities are included in the hostel fee and offer a fixed daily menu with vegetarian and non-vegetarian options. Special dietary requests can be raised with the hostel warden."
+  },
+  {
+    "tag": "hostel_leave",
+    "domain": "hostel",
+    "patterns": [
+      "how do I take leave from hostel",
+      "hostel outpass",
+      "hostel leave application",
+      "going home for the weekend from hostel"
+    ],
+    "response": "Students fill an outpass or leave request through the hostel office or portal, typically requiring parental consent for overnight or outstation leave."
+  },
+  {
+    "tag": "library",
+    "domain": "campus_facilities",
+    "patterns": [
+      "library timings",
+      "how many books can I borrow",
+      "library facility",
+      "does the college have a library",
+      "digital library access"
+    ],
+    "response": "The central library is open on weekdays and offers both physical books and digital/e-journal access. Students can typically borrow 2-3 books at a time using their library card."
+  },
+  {
+    "tag": "transport",
+    "domain": "campus_facilities",
+    "patterns": [
+      "is bus facility available",
+      "college transport routes",
+      "transport fee",
+      "does the college provide a bus service",
+      "commute options to college"
+    ],
+    "response": "Bus transport is available on select routes for a separate transport fee, paid each semester. Route and stop details are published by the transport office at the start of the academic year."
+  },
+  {
+    "tag": "wifi",
+    "domain": "campus_facilities",
+    "patterns": [
+      "is wifi available on campus",
+      "internet facility in college",
+      "hostel wifi",
+      "campus internet access"
+    ],
+    "response": "Wi-Fi is available across campus and in hostels for registered students, using login credentials issued by the IT department."
+  },
+  {
+    "tag": "medical_facility",
+    "domain": "campus_facilities",
+    "patterns": [
+      "is there a medical facility on campus",
+      "college health center",
+      "what if I get sick on campus",
+      "first aid facility",
+      "doctor on campus"
+    ],
+    "response": "The campus has a basic medical/first-aid center with a visiting doctor and nurse on specific days, along with tie-ups with nearby hospitals for emergencies."
+  },
+  {
+    "tag": "sports_facility",
+    "domain": "campus_facilities",
+    "patterns": [
+      "what sports facilities are available",
+      "does the college have a gym",
+      "sports ground",
+      "extracurricular activities",
+      "indoor games facility"
+    ],
+    "response": "The college offers sports grounds, an indoor games room, and a gym, along with inter-college tournaments and student sports clubs to join."
+  },
+  {
+    "tag": "id_card",
+    "domain": "general",
+    "patterns": [
+      "how do I get my student id card",
+      "lost my id card",
+      "id card replacement",
+      "when will I get my id card"
+    ],
+    "response": "ID cards are issued after admission confirmation. If lost, you can request a duplicate from the administrative office by paying a nominal reissue fee."
+  },
+  {
+    "tag": "attendance",
+    "domain": "academics",
+    "patterns": [
+      "what is the minimum attendance required",
+      "attendance criteria",
+      "how much attendance do I need",
+      "will I be debarred for low attendance"
+    ],
+    "response": "A minimum of 75% attendance is generally required to be eligible to sit for semester exams, with limited exceptions for approved medical leave."
+  },
+  {
+    "tag": "exam_revaluation",
+    "domain": "academics",
+    "patterns": [
+      "how do I apply for revaluation",
+      "recheck my exam paper",
+      "rechecking process",
+      "answer sheet re-evaluation"
+    ],
+    "response": "Revaluation requests can be submitted through the examination portal within a specified window after results are declared, along with the applicable fee per subject."
+  },
+  {
+    "tag": "transfer_certificate",
+    "domain": "general",
+    "patterns": [
+      "how do I get a transfer certificate",
+      "migration certificate process",
+      "tc after course completion",
+      "documents needed after graduation"
+    ],
+    "response": "Transfer and migration certificates can be requested from the academic office after course completion or withdrawal, usually after clearing all dues."
+  },
+  {
+    "tag": "grievance",
+    "domain": "general",
+    "patterns": [
+      "how do I raise a complaint",
+      "student grievance process",
+      "who do I contact for a complaint",
+      "grievance redressal cell",
+      "where can I complain about something",
+      "how do I complain about a professor"
+    ],
+    "response": "The college has a Grievance Redressal Cell where students can submit complaints online or in person, and issues are typically addressed within a stated turnaround time."
+  }
+]
+
